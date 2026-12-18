@@ -14,6 +14,7 @@ oligonucleotides with the LCMS-2050 single quadrupole mass spectrometer:
 
 - **Single file:** `index.html` (three.js r128 and its bloom passes load from cdnjs and jsDelivr).
 - **Demo mode:** press *Play demo* or the D key. Each text block stays on screen long enough to read at about 190 words per minute (about 7 minutes in all); the speed button cycles 1×, 1.5×, 2× and 0.75×.
+- **Loop** starts at the beginning and automatically repeats after the comparison and sources. Use the demo button or **D** to pause and resume. Scrolling pauses playback. Select **Loop** again or press **Esc** to stop.
 - **Interactive:** a charge-state ladder built from published peaks, a Qarray voltage sweep, and the 24-run screening grid.
 - Companion sites: https://kogason2010.github.io/nexera-uc-epsa/ · https://kogason2010.github.io/nexera-ic/ · https://kogason2010.github.io/nexera-ic-applications/
 
@@ -27,8 +28,8 @@ charge ladders (HILIC n-3(5′) and n-1(5′), siRNA sense strand), conditions, 
 Approximate (read from figures): Qarray bar heights (SSI Fig. 1), peak positions and heights of the redrawn
 chromatograms (01-00766 Fig. 13, 01-01180 Fig. 3, 01-01238 Fig. 1 heights).
 
-Calculated: the per-rung neutral mass in the charge ladder, |z| × m/z ± |z| × 1.00728. Rungs disagree by up to
-about 2 Da because single-quadrupole peaks are unit resolution; the deconvoluted values shown are the software's.
+Calculated: the per-rung neutral mass in the charge ladder, |z| × m/z ± |z| × 1.00728. The signed difference is the mass calculated from a single labelled peak minus the software's deconvoluted mass.
+Changing the selected peak preserves keyboard focus and updates the formula and difference.
 
 Illustrative: all 3D geometry (strands, adducts, duplex, columns) and the speed of strands through the columns,
 which is scaled to the published retention times.
